@@ -1,0 +1,3 @@
+hello to all
+good evening
+here i am testing git conflict mechanism.
